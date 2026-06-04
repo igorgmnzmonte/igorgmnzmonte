@@ -20,7 +20,7 @@ Busco minha primeira oportunidade de estágio em Engenharia de Software para con
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Scrum](https://img.shields.io/badge/scrum-007ACC?style=for-the-badge&logo=scrum&logoColor=white)
 
-* **Conceitos:** Kanban, Lógica de Programação e Estrutura de Dados.
+* **Conceitos:** Kanban, Lógica de Programação, Estrutura de Dados e Engenharia de requisitos.
 
 ## 🚀 Projeto em Destaque
 
@@ -29,7 +29,7 @@ Busco minha primeira oportunidade de estágio em Engenharia de Software para con
 ## 📜 Certificações em Destaque
 
 * **Fundamentos de Linguagem Python Para Análise de Dados, Data Science e Machine Learning** (64h) - *Data Science Academy* (Aproveitamento: 93%)
-* **Linux** - *NDG*
+* **Linux** - *NDG* (Aproveitamento: 90%)
 
 ## 📫 Como me encontrar
 
