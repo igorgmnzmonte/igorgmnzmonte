@@ -2,7 +2,7 @@
 
 ### Graduando em Engenharia de Software | Desenvolvedor Web e Back-end
 
-Sou estudante do 2º período de Engenharia de Software no IFPB e Técnico em Comércio. Meu maior diferencial é unir a visão estratégica de negócios e processos com o desenvolvimento de soluções tecnológicas. 
+Sou estudante do 3º período de Engenharia de Software no IFPB e Técnico em Comércio. Meu maior diferencial é unir a visão estratégica de negócios e processos com o desenvolvimento de soluções tecnológicas. 
 
 Busco minha primeira oportunidade de estágio em Engenharia de Software para contribuir com equipes ágeis, escrevendo código limpo e evoluindo tecnicamente. Trago também experiência prática com atendimento ao cliente, o que me desenvolveu *soft skills* cruciais como comunicação assertiva, adaptabilidade e escuta ativa para entender as reais necessidades dos usuários.
 
