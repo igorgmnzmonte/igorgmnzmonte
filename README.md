@@ -12,7 +12,7 @@
   <a href="mailto:igorgmnzmonte@gmail.com"><strong>igorgmnzmonte@gmail.com</strong></a>
 </p>
 
-Oi, eu sou o Igor. Estudo Engenharia de Software no IFPB (3º período) e sou técnico em Comércio, então costumo olhar para um sistema pelos dois lados: o código e o processo de negócio que ele precisa resolver.
+Oi, me chamo Igor. Estudo Engenharia de Software no IFPB (3º período) e sou técnico em Comércio, então costumo olhar para um sistema pelos dois lados: o código e o processo de negócio que ele precisa resolver.
 
 Hoje desenvolvo aplicações web com **TypeScript, Next.js e Python**, me importo com código limpo e com testes que realmente pegam bugs. Estou procurando estágio para trabalhar em um time ágil e construir software que vai para produção.
 
