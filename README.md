@@ -1,38 +1,89 @@
-# Olá, me chamo Igor! 👋
+<a href="https://igorgmnzmonte.github.io/Portfolio/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
+    <img alt="Igor Monte, estudante de Engenharia de Software no IFPB, em busca de estágio em front-end, back-end, full stack ou QA. João Pessoa, PB." src="assets/hero-dark.svg" width="100%">
+  </picture>
+</a>
 
-### Graduando em Engenharia de Software | Desenvolvedor Web e Back-end
+<p>
+  <a href="https://igorgmnzmonte.github.io/Portfolio/"><strong>Portfólio</strong></a> &nbsp;|&nbsp;
+  <a href="https://linkedin.com/in/igorgmnzmonte"><strong>LinkedIn</strong></a> &nbsp;|&nbsp;
+  <a href="mailto:igorgmnzmonte@gmail.com"><strong>igorgmnzmonte@gmail.com</strong></a>
+</p>
 
-Sou estudante do 3º período de Engenharia de Software no IFPB e Técnico em Comércio. Meu maior diferencial é unir a visão estratégica de negócios e processos com o desenvolvimento de soluções tecnológicas. 
+Oi, eu sou o Igor. Estudo Engenharia de Software no IFPB (3º período) e sou técnico em Comércio, então costumo olhar para um sistema pelos dois lados: o código e o processo de negócio que ele precisa resolver.
 
-Busco minha primeira oportunidade de estágio em Engenharia de Software para contribuir com equipes ágeis, escrevendo código limpo e evoluindo tecnicamente. Trago também experiência prática com atendimento ao cliente, o que me desenvolveu *soft skills* cruciais como comunicação assertiva, adaptabilidade e escuta ativa para entender as reais necessidades dos usuários.
+Hoje desenvolvo aplicações web com **TypeScript, Next.js e Python**, me importo com código limpo e com testes que realmente pegam bugs. Estou procurando estágio para trabalhar em um time ágil e construir software que vai para produção.
 
-## 🛠️ Minhas Tecnologias e Ferramentas
+## O que estou fazendo agora
 
-**Linguagens e Frameworks:**
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+- **Pesquisador extensionista no InovaAF** (IFPB / FEESC), em formação para a equipe de Quality Assurance: planejamento de testes, automação e validação de requisitos.
+- **Equipe de projetos da UniSigma Consultoria**, a empresa júnior do IFPB. Levanto requisitos com clientes reais, planejo entregas com Scrum e Kanban e também ajudo na prospecção.
 
-**Ferramentas e Metodologias:**
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Scrum](https://img.shields.io/badge/scrum-007ACC?style=for-the-badge&logo=scrum&logoColor=white)
+## Projetos
 
-* **Conceitos:** Kanban, Lógica de Programação, Estrutura de Dados e Engenharia de requisitos.
+### [SIRA](https://sira-jet.vercel.app) &nbsp;·&nbsp; reserva de salas e equipamentos do IFPB
 
-## 🚀 Projeto em Destaque
+`Next.js 16` `React 19` `TypeScript` `Supabase` `Tailwind CSS` `Vitest` `Playwright` `Vercel`
 
-* 👾 **[Porygon-Lab](https://github.com/Jose-Carlos-Abreu/porygon-lab)**: Aplicação Web Full-Stack (Pokédex) construída com **Python (Flask)**. Conta com sistema de autenticação, favoritos e gerenciamento de times de usuários. Projeto desenvolvido em equipe, utilizando arquitetura em camadas, modelagem UML e versionamento com Git/GitHub.
+Aplicação full stack em produção para gerenciar os ativos acadêmicos do campus, com controle de acesso por papéis (RBAC), autenticação em dois fatores (TOTP) e reservas com hold temporário.
 
-## 📜 Certificações em Destaque
+- Desenvolvi a **Central de Notificações** e o **Painel Administrativo de KPIs**, com agregações via RPCs no Postgres do Supabase, revalidação de cache e estado global com TanStack Query e Zustand.
+- Pipeline de CI/CD com GitHub Actions e Husky, com testes unitários, BDD com Cucumber, E2E com Playwright e checagem de acessibilidade WCAG 2.2 AA.
 
-* **Fundamentos de Linguagem Python Para Análise de Dados, Data Science e Machine Learning** (64h) - *Data Science Academy* (Aproveitamento: 93%)
-* **Linux** - *NDG* (Aproveitamento: 90%)
+[Acessar o SIRA](https://sira-jet.vercel.app) &nbsp;|&nbsp; [Repositório](https://github.com/igorgmnzmonte/SIRA)
 
-## 📫 Como me encontrar
+### [WorthMyTime](https://igorgmnzmonte.github.io/WorthMyTime) &nbsp;·&nbsp; quanto do seu tempo custa uma compra
 
-* 💼 **LinkedIn:** [linkedin.com/in/igorgmnzmonte](https://linkedin.com/in/igorgmnzmonte)
-* 📧 **E-mail:** igorgmnzmonte@gmail.com
-* 💻 **Portfolio:** [igorgmnzmonte.github.io/Portfolio/](https://igorgmnzmonte.github.io/Portfolio/)
+`HTML5` `CSS3` `JavaScript puro` `zero dependências`
+
+Painel de educação financeira que converte preços, financiamentos e assinaturas em horas, dias ou meses de trabalho, a partir do seu salário e da sua escala real (5x2, 6x1, 12x36).
+
+- Simulador de financiamento com juros compostos (Tabela Price), separando o custo do bem do custo dos juros.
+- Comparação de poder de compra entre países e controle de assinaturas, tudo rodando no navegador.
+- **Extensão para Chrome (v2.0)** que mostra o custo em tempo ao lado de cada preço na Amazon, Mercado Livre, Shopee e AliExpress.
+
+[Usar o WorthMyTime](https://igorgmnzmonte.github.io/WorthMyTime) &nbsp;|&nbsp; [Repositório](https://github.com/igorgmnzmonte/WorthMyTime) &nbsp;|&nbsp; [Extensão](https://github.com/igorgmnzmonte/WorthMyTimeExtension)
+
+### [Porygon Lab](https://github.com/Jose-Carlos-Abreu/porygon-lab) &nbsp;·&nbsp; Pokédex e montador de times
+
+`Python` `Flask` `SQLAlchemy` `JavaScript` `HTML5/CSS3`
+
+Primeiro projeto full stack, feito em equipe no 1º período. Arquitetura em camadas com Flask e SQLAlchemy, ingestão de dados via CSV, autenticação com rotas protegidas, favoritos e CRUD de times com validação de regras de negócio. Requisitos modelados com casos de uso em UML.
+
+[Repositório](https://github.com/Jose-Carlos-Abreu/porygon-lab)
+
+## Ferramentas
+
+| | |
+|---|---|
+| **Linguagens** | <img src="https://skillicons.dev/icons?i=ts,js,py,java,html,css" height="40" alt="TypeScript, JavaScript, Python, Java, HTML5, CSS3"> |
+| **Front-end** | <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind" height="40" alt="React, Next.js, Tailwind CSS"> &nbsp; TanStack Query, Zustand |
+| **Back-end e dados** | <img src="https://skillicons.dev/icons?i=supabase,postgres,flask,sqlite" height="40" alt="Supabase, PostgreSQL, Flask, SQLite"> &nbsp; SQLAlchemy, REST APIs, RLS |
+| **Testes e qualidade** | <img src="https://skillicons.dev/icons?i=vitest" height="40" alt="Vitest"> &nbsp; Playwright, Cucumber (BDD), Node Test Runner, ESLint, Prettier, WCAG 2.2 |
+| **DevOps e rotina** | <img src="https://skillicons.dev/icons?i=git,github,githubactions,vercel,linux,vscode" height="40" alt="Git, GitHub, GitHub Actions, Vercel, Linux, VS Code"> &nbsp; Husky |
+
+Também estudo engenharia de requisitos, banco de dados, POO com Java, estrutura de dados, redes, UML e gestão de processos de negócio.
+
+## Trajetória
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/trajetoria-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/trajetoria-light.svg">
+  <img alt="Linha do tempo: estágio de atendimento na Dimex (08 a 12/2024), Técnico em Comércio (2024), jovem aprendiz na AeC, operação Mercado Livre (04 a 09/2025), equipe de projetos da UniSigma Consultoria (desde 07/2026) e pesquisador extensionista em QA no InovaAF (desde 11/2026)." src="assets/trajetoria-dark.svg" width="100%">
+</picture>
+
+Antes da programação, trabalhei com atendimento e suporte operacional, inclusive na logística reversa da operação Mercado Livre. Foi ali que aprendi a priorizar chamados, investigar problemas com calma e entender o que o usuário realmente precisa.
+
+## Formação e certificados
+
+- **Bacharelado em Engenharia de Software**, IFPB. 3º período, conclusão prevista para 2029.
+- **Técnico em Comércio**, ECIT João Roberto Borges de Souza. Concluído em 2024.
+- **Fundamentos de Python para Data Science** (64h), Data Science Academy. Aproveitamento de 93%.
+- **Linux Essentials**, NDG / Cisco Networking Academy.
+- Português nativo e inglês intermediário.
+
+## Vamos conversar
+
+Se você tem uma vaga de estágio, um projeto ou só quer trocar ideia sobre desenvolvimento e qualidade de software, me chama no [LinkedIn](https://linkedin.com/in/igorgmnzmonte) ou por [e-mail](mailto:igorgmnzmonte@gmail.com).
