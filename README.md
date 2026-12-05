@@ -34,6 +34,18 @@ Aplicação full stack em produção para gerenciar os ativos acadêmicos do cam
 
 [Acessar o SIRA](https://sira-jet.vercel.app) &nbsp;|&nbsp; [Repositório](https://github.com/igorgmnzmonte/SIRA)
 
+### [GlyphGrab](https://igorgmnzmonte.github.io/glyphgrab/) &nbsp;·&nbsp; OCR de tela para acesso remoto
+
+`Electron` `Node.js` `tesseract.js` `Wayland/X11` `GitHub Actions` `MIT`
+
+App de bandeja open source para Windows e Linux que copia texto de qualquer área da tela via OCR. Feito para abas do Guacamole, VMs e consoles remotos onde o Ctrl+C está bloqueado: aperte Ctrl+Shift+X, arraste sobre o texto e cole.
+
+- OCR 100% offline em inglês e português, sem nuvem e sem telemetria.
+- Captura de tela por plataforma no Windows, Wayland (Hyprland, KDE, GNOME) e X11, em monitores com escalas diferentes.
+- Electron endurecido (isolamento de contexto, sandbox), testes automatizados e pipeline no GitHub Actions que gera instalador, `.exe` portátil, AppImage e `.pacman` a cada release.
+
+[Site do GlyphGrab](https://igorgmnzmonte.github.io/glyphgrab/) &nbsp;|&nbsp; [Repositório](https://github.com/igorgmnzmonte/glyphgrab) &nbsp;|&nbsp; [Baixar](https://github.com/igorgmnzmonte/glyphgrab/releases/latest)
+
 ### [WorthMyTime](https://igorgmnzmonte.github.io/WorthMyTime) &nbsp;·&nbsp; quanto do seu tempo custa uma compra
 
 `HTML5` `CSS3` `JavaScript puro` `zero dependências`
@@ -59,8 +71,8 @@ Primeiro projeto full stack, feito em equipe no 1º período. Arquitetura em cam
 | | |
 |---|---|
 | **Linguagens** | <img src="https://skillicons.dev/icons?i=ts,js,py,java,html,css" height="40" alt="TypeScript, JavaScript, Python, Java, HTML5, CSS3"> |
-| **Front-end** | <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind" height="40" alt="React, Next.js, Tailwind CSS"> &nbsp; TanStack Query, Zustand |
-| **Back-end e dados** | <img src="https://skillicons.dev/icons?i=supabase,postgres,flask,sqlite" height="40" alt="Supabase, PostgreSQL, Flask, SQLite"> &nbsp; SQLAlchemy, REST APIs, RLS |
+| **Front-end e desktop** | <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,electron" height="40" alt="React, Next.js, Tailwind CSS, Electron"> &nbsp; TanStack Query, Zustand |
+| **Back-end e dados** | <img src="https://skillicons.dev/icons?i=nodejs,supabase,postgres,flask,sqlite" height="40" alt="Node.js, Supabase, PostgreSQL, Flask, SQLite"> &nbsp; SQLAlchemy, REST APIs, RLS |
 | **Testes e qualidade** | <img src="https://skillicons.dev/icons?i=vitest" height="40" alt="Vitest"> &nbsp; Playwright, Cucumber (BDD), Node Test Runner, ESLint, Prettier, WCAG 2.2 |
 | **DevOps e rotina** | <img src="https://skillicons.dev/icons?i=git,github,githubactions,vercel,linux,vscode" height="40" alt="Git, GitHub, GitHub Actions, Vercel, Linux, VS Code"> &nbsp; Husky |
 
